@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <h1 class="title">Hello World!</h1>
+      <p id="currentTime"></p>
+      <script src="script.js"></script>
+  </body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KBCC | Premium Textile Weaving Solutions</title>
+    <style>
+        /* General Styles */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+        body { line-height: 1.6; color: #333; scroll-behavior: smooth; background-color: #f4f4f4; }
+        
+        /* Navigation */
+        nav { background: #1a1a1a; color: white; padding: 15px 5%; position: fixed; width: 100%; top: 0; z-index: 1000; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+        .logo { font-size: 1.4rem; font-weight: bold; color: #ffcc00; }
+        .nav-links { list-style: none; display: flex; align-items: center; }
+        .nav-links li { margin-left: 25px; }
+        .nav-links a { color: white; text-decoration: none; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; transition: 0.3s; }
+        .nav-links a:hover { color: #ffcc00; }
+        .phone-nav { background: #ffcc00; color: #1a1a1a !important; padding: 8px 15px; border-radius: 4px; font-weight: bold; }
+
+        /* Hero Section */
+        .hero { height: 80vh; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://raw.githubusercontent.com/google/generative-ai-docs/main/site/en/tutorials/assets/weaving_factory.jpg'); background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white; padding-top: 60px; }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 15px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; max-width: 800px; color: #ddd; }
+
+        /* Sections */
+        section { padding: 100px 10%; }
+        h2 { text-align: center; margin-bottom: 50px; font-size: 2.2rem; position: relative; padding-bottom: 15px; }
+        h2::after { content: ''; background: #ffcc00; height: 4px; width: 60px; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); }
+
+        /* About Section */
+        #about { background: white; }
+        .about-flex { display: flex; align-items: center; gap: 50px; flex-wrap: wrap; }
+        .about-text { flex: 1; min-width: 300px; }
+        .about-image { flex: 1; min-width: 300px; border-radius: 8px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .about-image img { width: 100%; display: block; }
+
+        /* Machines Section */
+        .machine-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .machine-card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; border-bottom: 4px solid #ddd; }
+        .machine-card:hover { transform: translateY(-10px); border-bottom-color: #ffcc00; }
+        .machine-img { width: 100%; height: 220px; background-color: #eee; object-fit: cover; }
+        .machine-info { padding: 25px; }
+        .machine-info h3 { margin-bottom: 10px; color: #1a1a1a; }
+
+        /* Contact Footer */
+        footer { background: #1a1a1a; color: white; padding: 60px 10% 20px; }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; margin-bottom: 40px; }
+        .footer-content h3 { color: #ffcc00; margin-bottom: 20px; }
+        .contact-item { margin-bottom: 10px; display: flex; align-items: center; }
+        .footer-bottom { text-align: center; border-top: 1px solid #333; padding-top: 20px; font-size: 0.8rem; color: #888; }
+        
+        .call-btn { display: inline-block; background: #ffcc00; color: #1a1a1a; padding: 15px 35px; text-decoration: none; font-weight: bold; border-radius: 5px; margin-top: 20px; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">KBCC (Est. 2014)</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#machines">Machines</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="tel:+917575030342" class="phone-nav">📞 7575030342</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <h1>Premium Textile Weaving Solutions</h1>
+        <p>Providing Gujarat's textile industry with high-precision, robust weaving machinery for over a decade.</p>
+        <a href="tel:+917575030342" class="call-btn">Call: 75750 30342</a>
+    </header>
+
+    <section id="about">
+        <h2>Our Legacy</h2>
+        <div class="about-flex">
+            <div class="about-text">
+                <p><strong>Founded in 2014 by Bhavya Bulsara</strong>, KBCC has been a cornerstone of the Valsad textile community. We specialize in supplying high-efficiency machines that allow local manufacturers to scale production with unmatched reliability.</p>
+                <br>
+                <p>Based in the heart of Valsad, we understand the local industry needs and provide 24/7 support for all our installations.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1558444479-c8f027d49975?auto=format&fit=crop&q=80&w=800" alt="KBCC Factory Floor">
+            </div>
+        </div>
+    </section>
+
+    <section id="machines">
+        <h2>Our Precision Machines</h2>
+        <div class="machine-grid">
+            <div class="machine-card">
+                <img src="https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?auto=format&fit=crop&q=80&w=800" alt="Rapier Loom" class="machine-img">
+                <div class="machine-info">
+                    <h3>High-Speed Rapier Loom</h3>
+                    <p>Optimized for versatility and low maintenance costs.</p>
+                </div>
+            </div>
+            <div class="machine-card">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800" alt="Jacquard" class="machine-img">
+                <div class="machine-info">
+                    <h3>Electronic Jacquard</h3>
+                    <p>Create intricate patterns with computerized precision.</p>
+                </div>
+            </div>
+            <div class="machine-card">
+                <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" alt="Power Loom" class="machine-img">
+                <div class="machine-info">
+                    <h3>Automatic Power Looms</h3>
+                    <p>The heavy-duty workhorse of the modern weaving shed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div>
+                <h3>KBCC Valsad</h3>
+                <p>Leading suppliers of textile machinery in Gujarat since 2014.</p>
+                <p style="margin-top: 15px;"><strong>Owner:</strong> Bhavya Bulsara</p>
+            </div>
+            <div>
+                <h3>Quick Contact</h3>
+                <p class="contact-item">📍 Shop No. 24, Near Town Hall, Valsad</p>
+                <p class="contact-item">📮 Gujarat - 396001</p>
+                <p class="contact-item">📞 <a href="tel:+917575030342" style="color: #ffcc00; text-decoration: none;">+91 75750 30342</a></p>
+            </div>
+            <div>
+                <h3>Hours</h3>
+                <p>Mon - Sat: 10:00 AM - 7:00 PM</p>
+                <p>Sunday: Closed</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 KBCC Textile Machinery. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
